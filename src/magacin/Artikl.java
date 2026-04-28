@@ -1,5 +1,7 @@
 package magacin;
 
+import java.util.Objects;
+
 public class Artikl {
 
 	private String naziv;
@@ -34,6 +36,26 @@ public class Artikl {
 	public void setKolicina(int kolicina) {
 		this.kolicina = kolicina;
 	}
+	@Override
+	public String toString() {
+		return "Artikl [naziv=" + naziv + ", sifra=" + sifra + ", opis=" + opis + ", kolicina=" + kolicina + "]";
+	}
+	@Override
+	public int hashCode() {
+		return Objects.hash(sifra);
+	}
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Artikl other = (Artikl) obj;
+		return sifra == other.sifra;
+	}
+	
 	
 	
 }
