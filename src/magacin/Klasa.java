@@ -46,6 +46,7 @@ public class Klasa implements MagacinInterface {
 			}
 		}
 		throw new Exception();
+
 	}
 
 }
